@@ -1,0 +1,26 @@
+feature,importance
+compound_tier_HARD,0.07819
+CircuitLength,0.06891
+EventName_Canadian Grand Prix,0.05838
+designedLaps,0.05549
+Stint,0.04559
+laps_left_at_stint_start,0.04505
+TyreAge,0.03768
+stint_start_progress,0.03745
+EventName_Tuscan Grand Prix,0.03714
+EventName_Bahrain Grand Prix,0.02875
+total_race_km,0.02444
+EventName_Italian Grand Prix,0.0219
+EventName_French Grand Prix,0.01988
+EventName_Abu Dhabi Grand Prix,0.01656
+lapNumberAtBeginingOfStint,0.01459
+meanHumid,0.01448
+meanTrackTemp,0.01365
+compound_tier_SOFT,0.01229
+Team_Sauber,0.01215
+meanAirTemp,0.01197
+EventName_Austrian Grand Prix,0.01173
+EventName_Hungarian Grand Prix,0.011
+EventName_Brazilian Grand Prix,0.01094
+EventName_Chinese Grand Prix,0.01036
+bestPreRaceTime,0.01016

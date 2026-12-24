@@ -1,0 +1,79 @@
+modern_circuit_id,circuitId,circuit_name,locality,country,mapping_source
+adelaide,29,Adelaide Street Circuit,Adelaide,Australia,historical_exact_ref
+ain-diab,64,Ain Diab,Casablanca,Morocco,historical_exact_ref
+aintree,58,Aintree,Liverpool,UK,historical_exact_ref
+albert_park,1,Albert Park Grand Prix Circuit,Melbourne,Australia,historical_exact_ref
+americas,69,Circuit of the Americas,Austin,USA,historical_exact_ref
+anderstorp,47,Scandinavian Raceway,Anderstorp,Sweden,historical_exact_ref
+avus,61,AVUS,Berlin,Germany,historical_exact_ref
+bahrain,3,Bahrain International Circuit,Sakhir,Bahrain,historical_exact_ref
+baku,73,Baku City Circuit,Baku,Azerbaijan,historical_exact_ref
+boavista,59,Circuito da Boavista,Oporto,Portugal,historical_exact_ref
+brands_hatch,38,Brands Hatch,Kent,UK,historical_exact_ref
+bremgarten,66,Circuit Bremgarten,Bern,Switzerland,historical_exact_ref
+buddh,68,Buddh International Circuit,Uttar Pradesh,India,historical_exact_ref
+catalunya,4,Circuit de Barcelona-Catalunya,Barcelona,Spain,historical_exact_ref
+charade,51,Charade Circuit,Clermont-Ferrand,France,historical_exact_ref
+dallas,42,Fair Park,Dallas,USA,historical_exact_ref
+detroit,37,Detroit Street Circuit,Detroit,USA,historical_exact_ref
+dijon,41,Dijon-Prenois,Dijon,France,historical_exact_ref
+donington,31,Donington Park,Castle Donington,UK,historical_exact_ref
+essarts,53,Rouen-Les-Essarts,Rouen,France,historical_exact_ref
+estoril,27,Autódromo do Estoril,Estoril,Portugal,historical_exact_ref
+fuji,16,Fuji Speedway,Oyama,Japan,historical_exact_ref
+galvez,25,Autódromo Juan y Oscar Gálvez,Buenos Aires,Argentina,historical_exact_ref
+george,56,Prince George Circuit,Eastern Cape Province,South Africa,historical_exact_ref
+hockenheimring,10,Hockenheimring,Hockenheim,Germany,historical_exact_ref
+hungaroring,11,Hungaroring,Budapest,Hungary,historical_exact_ref
+imola,21,Autodromo Enzo e Dino Ferrari,Imola,Italy,historical_exact_ref
+indianapolis,19,Indianapolis Motor Speedway,Indianapolis,USA,historical_exact_ref
+interlagos,18,Autódromo José Carlos Pace,São Paulo,Brazil,historical_exact_ref
+istanbul,5,Istanbul Park,Istanbul,Turkey,historical_exact_ref
+jacarepagua,36,Autódromo Internacional Nelson Piquet,Rio de Janeiro,Brazil,historical_exact_ref
+jarama,45,Jarama,Madrid,Spain,historical_exact_ref
+jeddah,77,Jeddah Corniche Circuit,Jeddah,Saudi Arabia,historical_exact_ref
+jerez,26,Circuito de Jerez,Jerez de la Frontera,Spain,historical_exact_ref
+kyalami,30,Kyalami,Midrand,South Africa,historical_exact_ref
+las_vegas,44,Las Vegas Street Circuit,Nevada,USA,historical_exact_ref
+lemans,54,Le Mans,Le Mans,France,historical_exact_ref
+long_beach,43,Long Beach,California,USA,historical_exact_ref
+losail,78,Losail International Circuit,Lusail,Qatar,historical_exact_ref
+madring,81,Madring,Madrid,Spain,modern_new_entity
+magny_cours,8,Circuit de Nevers Magny-Cours,Magny Cours,France,historical_exact_ref
+marina_bay,15,Marina Bay Street Circuit,Marina Bay,Singapore,historical_exact_ref
+miami,79,Miami International Autodrome,Miami,USA,historical_exact_ref
+monaco,6,Circuit de Monaco,Monte Carlo,Monaco,historical_exact_ref
+monsanto,62,Monsanto Park Circuit,Lisbon,Portugal,historical_exact_ref
+montjuic,49,Montjuïc,Barcelona,Spain,historical_exact_ref
+monza,14,Autodromo Nazionale di Monza,Monza,Italy,historical_exact_ref
+mosport,48,Mosport International Raceway,Ontario,Canada,historical_exact_ref
+mugello,76,Autodromo Internazionale del Mugello,Mugello,Italy,historical_exact_ref
+nivelles,50,Nivelles-Baulers,Brussels,Belgium,historical_exact_ref
+nurburgring,20,Nürburgring,Nürburg,Germany,historical_exact_ref
+okayama,28,Okayama International Circuit,Okayama,Japan,historical_exact_ref
+pedralbes,67,Circuit de Pedralbes,Barcelona,Spain,historical_exact_ref
+pescara,65,Pescara Circuit,Pescara,Italy,historical_exact_ref
+phoenix,33,Phoenix street circuit,Phoenix,USA,historical_exact_ref
+portimao,75,Autódromo Internacional do Algarve,Portimão,Portugal,historical_exact_ref
+red_bull_ring,70,Red Bull Ring,Spielberg,Austria,historical_exact_ref
+reims,55,Reims-Gueux,Reims,France,historical_exact_ref
+ricard,34,Circuit Paul Ricard,Le Castellet,France,historical_exact_ref
+riverside,60,Riverside International Raceway,California,USA,historical_exact_ref
+rodriguez,32,Autódromo Hermanos Rodríguez,Mexico City,Mexico,historical_exact_ref
+sebring,63,Sebring International Raceway,Florida,USA,historical_exact_ref
+sepang,2,Sepang International Circuit,Kuala Lumpur,Malaysia,historical_exact_ref
+shanghai,17,Shanghai International Circuit,Shanghai,China,historical_exact_ref
+silverstone,9,Silverstone Circuit,Silverstone,UK,historical_exact_ref
+sochi,71,Sochi Autodrom,Sochi,Russia,historical_exact_ref
+spa,13,Circuit de Spa-Francorchamps,Spa,Belgium,historical_exact_ref
+suzuka,22,Suzuka Circuit,Suzuka,Japan,historical_exact_ref
+tremblant,52,Circuit Mont-Tremblant,Quebec,Canada,historical_exact_ref
+valencia,12,Valencia Street Circuit,Valencia,Spain,historical_exact_ref
+vegas,80,Las Vegas Strip Street Circuit,Las Vegas,USA,historical_exact_ref
+villeneuve,7,Circuit Gilles Villeneuve,Montreal,Canada,historical_exact_ref
+watkins_glen,46,Watkins Glen,New York State,USA,historical_exact_ref
+yas_marina,24,Yas Marina Circuit,Abu Dhabi,UAE,historical_exact_ref
+yeongam,35,Korean International Circuit,Yeongam County,Korea,historical_exact_ref
+zandvoort,39,Circuit Park Zandvoort,Zandvoort,Netherlands,historical_exact_ref
+zeltweg,57,Zeltweg,Styria,Austria,historical_exact_ref
+zolder,40,Zolder,Heusden-Zolder,Belgium,historical_exact_ref

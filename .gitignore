@@ -1,0 +1,15 @@
+# Virtual environments & caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Raw & intermediate ML files (not needed to run the Streamlit dashboard)
+data/raw/
+data/ml_ready/
+
+# Duplicate processed CSVs not loaded by the app (keeps repo light & fast)
+data/processed/lap_times_clean.csv
+data/processed/F1_RaceIQ_Modern_Lap_Dataset_2020_2024.csv
+data/processed/weather_clean.csv

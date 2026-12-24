@@ -1,0 +1,772 @@
+{
+  "lap_time": {
+    "task_type": "regression",
+    "target": "LapTimeSeconds",
+    "split": {
+      "train_years": [
+        2020,
+        2021,
+        2022
+      ],
+      "val_years": [
+        2023
+      ],
+      "test_years": [
+        2024
+      ],
+      "train_rows": 55541,
+      "val_rows": 20779,
+      "test_rows": 23361
+    },
+    "best_model": "XGBoost (Residual Delta)",
+    "model_file": "lap_time_model.pkl",
+    "models": {
+      "Naive (prev_rolling3_mean)": {
+        "val": {
+          "mae": 0.745,
+          "rmse": 1.732,
+          "r2": 0.9744
+        },
+        "test": {
+          "mae": 0.8264,
+          "rmse": 1.8591,
+          "r2": 0.9665
+        },
+        "fit_sec": 0.0
+      },
+      "Ridge Regression": {
+        "train": {
+          "mae": 0.8351,
+          "rmse": 1.7334,
+          "r2": 0.9807
+        },
+        "val": {
+          "mae": 1.037,
+          "rmse": 1.7547,
+          "r2": 0.9738
+        },
+        "test": {
+          "mae": 1.3659,
+          "rmse": 2.1442,
+          "r2": 0.9555
+        },
+        "fit_sec": 1.33
+      },
+      "Random Forest": {
+        "train": {
+          "mae": 0.4439,
+          "rmse": 1.0445,
+          "r2": 0.993
+        },
+        "val": {
+          "mae": 0.6008,
+          "rmse": 1.293,
+          "r2": 0.9858
+        },
+        "test": {
+          "mae": 0.7372,
+          "rmse": 1.5832,
+          "r2": 0.9757
+        },
+        "fit_sec": 33.14
+      },
+      "XGBoost": {
+        "train": {
+          "mae": 0.4774,
+          "rmse": 0.9284,
+          "r2": 0.9945
+        },
+        "val": {
+          "mae": 0.6693,
+          "rmse": 1.3385,
+          "r2": 0.9847
+        },
+        "test": {
+          "mae": 0.82,
+          "rmse": 1.6565,
+          "r2": 0.9734
+        },
+        "fit_sec": 8.67
+      },
+      "XGBoost (Residual Delta)": {
+        "train": {
+          "mae": 0.483,
+          "rmse": 0.9577,
+          "r2": 0.9941
+        },
+        "val": {
+          "mae": 0.6038,
+          "rmse": 1.3015,
+          "r2": 0.9856
+        },
+        "test": {
+          "mae": 0.6581,
+          "rmse": 1.5402,
+          "r2": 0.977
+        },
+        "fit_sec": 7.15
+      }
+    },
+    "top_features": [
+      {
+        "feature": "lap",
+        "importance": 0.06626
+      },
+      {
+        "feature": "prev_rolling3_std",
+        "importance": 0.06178
+      },
+      {
+        "feature": "circuitId_13",
+        "importance": 0.03093
+      },
+      {
+        "feature": "circuitId_70",
+        "importance": 0.03054
+      },
+      {
+        "feature": "prev_lap_time_valid_delta",
+        "importance": 0.026
+      },
+      {
+        "feature": "circuitId_78",
+        "importance": 0.02578
+      },
+      {
+        "feature": "prev_lap_delta_vs_roll5",
+        "importance": 0.02454
+      },
+      {
+        "feature": "prev_gap_to_own_best",
+        "importance": 0.02408
+      },
+      {
+        "feature": "prev_laps_in_stint",
+        "importance": 0.02385
+      },
+      {
+        "feature": "lap_progress",
+        "importance": 0.0232
+      },
+      {
+        "feature": "stint_num_est",
+        "importance": 0.02301
+      },
+      {
+        "feature": "circuitId_22",
+        "importance": 0.02183
+      }
+    ]
+  },
+  "tyre_degradation": {
+    "task_type": "regression",
+    "target": "fuel_adj_deg_slope",
+    "split": {
+      "train_years": [
+        2018,
+        2019,
+        2020
+      ],
+      "val_years": [
+        2021
+      ],
+      "test_years": [
+        2022
+      ],
+      "train_rows": 2055,
+      "val_rows": 728,
+      "test_rows": 370
+    },
+    "best_model": "Ridge Regression",
+    "model_file": "tyre_model.pkl",
+    "models": {
+      "Naive (Train Median)": {
+        "val": {
+          "mae": 0.053,
+          "rmse": 0.078,
+          "r2": -0.0156
+        },
+        "test": {
+          "mae": 0.092,
+          "rmse": 0.1335,
+          "r2": -0.1414
+        },
+        "fit_sec": 0.0
+      },
+      "Ridge Regression": {
+        "train": {
+          "mae": 0.0629,
+          "rmse": 0.1007,
+          "r2": 0.0944
+        },
+        "val": {
+          "mae": 0.0554,
+          "rmse": 0.0794,
+          "r2": -0.0528
+        },
+        "test": {
+          "mae": 0.0965,
+          "rmse": 0.139,
+          "r2": -0.2372
+        },
+        "fit_sec": 0.03
+      },
+      "Random Forest": {
+        "train": {
+          "mae": 0.0431,
+          "rmse": 0.0717,
+          "r2": 0.541
+        },
+        "val": {
+          "mae": 0.055,
+          "rmse": 0.0804,
+          "r2": -0.0801
+        },
+        "test": {
+          "mae": 0.093,
+          "rmse": 0.1347,
+          "r2": -0.162
+        },
+        "fit_sec": 0.42
+      },
+      "XGBoost": {
+        "train": {
+          "mae": 0.0449,
+          "rmse": 0.0701,
+          "r2": 0.5603
+        },
+        "val": {
+          "mae": 0.0549,
+          "rmse": 0.0805,
+          "r2": -0.0828
+        },
+        "test": {
+          "mae": 0.0947,
+          "rmse": 0.1368,
+          "r2": -0.1982
+        },
+        "fit_sec": 0.6
+      }
+    },
+    "top_features": [
+      {
+        "feature": "EventName_Russian Grand Prix",
+        "importance": 0.04194
+      },
+      {
+        "feature": "EventName_Bahrain Grand Prix",
+        "importance": 0.03902
+      },
+      {
+        "feature": "EventName_Emilia Romagna Grand Prix",
+        "importance": 0.03663
+      },
+      {
+        "feature": "Driver_RUS",
+        "importance": 0.03526
+      },
+      {
+        "feature": "EventName_United States Grand Prix",
+        "importance": 0.03395
+      },
+      {
+        "feature": "EventName_Sakhir Grand Prix",
+        "importance": 0.0321
+      },
+      {
+        "feature": "EventName_Singapore Grand Prix",
+        "importance": 0.02817
+      },
+      {
+        "feature": "Driver_VAN",
+        "importance": 0.02781
+      },
+      {
+        "feature": "EventName_Australian Grand Prix",
+        "importance": 0.02708
+      },
+      {
+        "feature": "Driver_ERI",
+        "importance": 0.02661
+      },
+      {
+        "feature": "EventName_Austrian Grand Prix",
+        "importance": 0.02605
+      },
+      {
+        "feature": "EventName_Mexican Grand Prix",
+        "importance": 0.0254
+      }
+    ]
+  },
+  "pit_stop_next_3_laps": {
+    "task_type": "classification",
+    "target": "pit_next_3_laps",
+    "prediction_window": "Pit stop within next 3 laps (lap+1 to lap+3)",
+    "split": {
+      "train_years": [
+        2020,
+        2021,
+        2022
+      ],
+      "val_years": [
+        2023
+      ],
+      "test_years": [
+        2024
+      ],
+      "train_rows": 63336,
+      "val_rows": 23475,
+      "test_rows": 25775,
+      "train_pos_rate": 0.0913,
+      "test_pos_rate": 0.0873
+    },
+    "best_model": "XGBoost",
+    "best_threshold": 0.5352,
+    "model_file": "pit_stop_model.pkl",
+    "models": {
+      "Naive (Always No-Pit)": {
+        "threshold": 0.5,
+        "val": {
+          "accuracy": 0.9005,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "roc_auc": 0.5,
+          "pr_auc": 0.0995
+        },
+        "test": {
+          "accuracy": 0.9127,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "roc_auc": 0.5,
+          "pr_auc": 0.0873
+        },
+        "fit_sec": 0.0
+      },
+      "Logistic Regression": {
+        "threshold": 0.5641,
+        "val": {
+          "accuracy": 0.7557,
+          "precision": 0.1983,
+          "recall": 0.4782,
+          "f1": 0.2804,
+          "roc_auc": 0.6879,
+          "pr_auc": 0.1966
+        },
+        "test": {
+          "accuracy": 0.6978,
+          "precision": 0.1527,
+          "recall": 0.5416,
+          "f1": 0.2382,
+          "roc_auc": 0.6694,
+          "pr_auc": 0.143,
+          "confusion_matrix": [
+            [
+              16767,
+              6759
+            ],
+            [
+              1031,
+              1218
+            ]
+          ]
+        },
+        "fit_sec": 1.76
+      },
+      "Random Forest": {
+        "threshold": 0.4697,
+        "val": {
+          "accuracy": 0.8159,
+          "precision": 0.2724,
+          "recall": 0.5086,
+          "f1": 0.3547,
+          "roc_auc": 0.7467,
+          "pr_auc": 0.2497
+        },
+        "test": {
+          "accuracy": 0.7937,
+          "precision": 0.2197,
+          "recall": 0.5345,
+          "f1": 0.3114,
+          "roc_auc": 0.7682,
+          "pr_auc": 0.2569,
+          "confusion_matrix": [
+            [
+              19256,
+              4270
+            ],
+            [
+              1047,
+              1202
+            ]
+          ]
+        },
+        "fit_sec": 1.42
+      },
+      "XGBoost": {
+        "threshold": 0.5352,
+        "val": {
+          "accuracy": 0.8304,
+          "precision": 0.2858,
+          "recall": 0.47,
+          "f1": 0.3555,
+          "roc_auc": 0.753,
+          "pr_auc": 0.2479
+        },
+        "test": {
+          "accuracy": 0.7955,
+          "precision": 0.2119,
+          "recall": 0.4944,
+          "f1": 0.2967,
+          "roc_auc": 0.7535,
+          "pr_auc": 0.2538,
+          "confusion_matrix": [
+            [
+              19391,
+              4135
+            ],
+            [
+              1137,
+              1112
+            ]
+          ]
+        },
+        "fit_sec": 5.58
+      }
+    },
+    "top_features": [
+      {
+        "feature": "circuitId_14",
+        "importance": 0.03133
+      },
+      {
+        "feature": "prev_cum_pits",
+        "importance": 0.03129
+      },
+      {
+        "feature": "rainfall_ratio",
+        "importance": 0.02997
+      },
+      {
+        "feature": "circuitId_71",
+        "importance": 0.02888
+      },
+      {
+        "feature": "circ_train_pit_rate",
+        "importance": 0.02847
+      },
+      {
+        "feature": "circuitId_73",
+        "importance": 0.02785
+      },
+      {
+        "feature": "prev_pit_window_norm",
+        "importance": 0.02669
+      },
+      {
+        "feature": "stint_num_est",
+        "importance": 0.02461
+      },
+      {
+        "feature": "circ_train_med_first_pit_lap",
+        "importance": 0.02381
+      },
+      {
+        "feature": "lap_progress",
+        "importance": 0.02157
+      },
+      {
+        "feature": "laps_remaining",
+        "importance": 0.02045
+      },
+      {
+        "feature": "laps_from_circ_first_pit",
+        "importance": 0.02009
+      }
+    ]
+  },
+  "stint_length": {
+    "task_type": "regression",
+    "target": "StintLen",
+    "split": {
+      "train_years": [
+        2018,
+        2019,
+        2020
+      ],
+      "val_years": [
+        2021
+      ],
+      "test_years": [
+        2022
+      ],
+      "train_rows": 2326,
+      "val_rows": 844,
+      "test_rows": 404
+    },
+    "best_model": "XGBoost",
+    "model_file": "stint_model.pkl",
+    "models": {
+      "Naive (Train Median)": {
+        "val": {
+          "mae": 9.2962,
+          "rmse": 11.4081,
+          "r2": -0.0192
+        },
+        "test": {
+          "mae": 8.6881,
+          "rmse": 10.6218,
+          "r2": -0.0256
+        },
+        "fit_sec": 0.0
+      },
+      "Ridge Regression": {
+        "train": {
+          "mae": 7.2847,
+          "rmse": 9.3444,
+          "r2": 0.3538
+        },
+        "val": {
+          "mae": 8.3506,
+          "rmse": 10.6162,
+          "r2": 0.1174
+        },
+        "test": {
+          "mae": 9.4147,
+          "rmse": 11.8196,
+          "r2": -0.27
+        },
+        "fit_sec": 0.07
+      },
+      "Random Forest": {
+        "train": {
+          "mae": 2.7231,
+          "rmse": 4.1525,
+          "r2": 0.8724
+        },
+        "val": {
+          "mae": 7.332,
+          "rmse": 9.257,
+          "r2": 0.3289
+        },
+        "test": {
+          "mae": 7.5314,
+          "rmse": 9.7882,
+          "r2": 0.1291
+        },
+        "fit_sec": 1.88
+      },
+      "XGBoost": {
+        "train": {
+          "mae": 3.56,
+          "rmse": 4.8593,
+          "r2": 0.8253
+        },
+        "val": {
+          "mae": 7.2157,
+          "rmse": 9.0668,
+          "r2": 0.3562
+        },
+        "test": {
+          "mae": 8.1363,
+          "rmse": 10.4979,
+          "r2": -0.0018
+        },
+        "fit_sec": 0.98
+      }
+    },
+    "top_features": [
+      {
+        "feature": "compound_tier_HARD",
+        "importance": 0.07819
+      },
+      {
+        "feature": "CircuitLength",
+        "importance": 0.06891
+      },
+      {
+        "feature": "EventName_Canadian Grand Prix",
+        "importance": 0.05838
+      },
+      {
+        "feature": "designedLaps",
+        "importance": 0.05549
+      },
+      {
+        "feature": "Stint",
+        "importance": 0.04559
+      },
+      {
+        "feature": "laps_left_at_stint_start",
+        "importance": 0.04505
+      },
+      {
+        "feature": "TyreAge",
+        "importance": 0.03768
+      },
+      {
+        "feature": "stint_start_progress",
+        "importance": 0.03745
+      },
+      {
+        "feature": "EventName_Tuscan Grand Prix",
+        "importance": 0.03714
+      },
+      {
+        "feature": "EventName_Bahrain Grand Prix",
+        "importance": 0.02875
+      },
+      {
+        "feature": "total_race_km",
+        "importance": 0.02444
+      },
+      {
+        "feature": "EventName_Italian Grand Prix",
+        "importance": 0.0219
+      }
+    ]
+  },
+  "derived_stint_deg_2020_2024": {
+    "task_type": "regression",
+    "target": "fuel_adj_deg_sec_per_lap",
+    "split": {
+      "train_years": [
+        2020,
+        2021,
+        2022
+      ],
+      "val_years": [
+        2023
+      ],
+      "test_years": [
+        2024
+      ],
+      "train_rows": 2626,
+      "val_rows": 1015,
+      "test_rows": 1060
+    },
+    "best_model": "Random Forest",
+    "model_file": "derived_deg_model.pkl",
+    "models": {
+      "Naive (Train Median)": {
+        "val": {
+          "mae": 0.0763,
+          "rmse": 0.1184,
+          "r2": -0.0034
+        },
+        "test": {
+          "mae": 0.091,
+          "rmse": 0.1456,
+          "r2": -0.0015
+        },
+        "fit_sec": 0.0
+      },
+      "Ridge Regression": {
+        "train": {
+          "mae": 0.0845,
+          "rmse": 0.1337,
+          "r2": 0.2169
+        },
+        "val": {
+          "mae": 0.0888,
+          "rmse": 0.1338,
+          "r2": -0.28
+        },
+        "test": {
+          "mae": 0.0993,
+          "rmse": 0.1467,
+          "r2": -0.0172
+        },
+        "fit_sec": 0.05
+      },
+      "Random Forest": {
+        "train": {
+          "mae": 0.0607,
+          "rmse": 0.0987,
+          "r2": 0.5732
+        },
+        "val": {
+          "mae": 0.0732,
+          "rmse": 0.1155,
+          "r2": 0.0459
+        },
+        "test": {
+          "mae": 0.0982,
+          "rmse": 0.1521,
+          "r2": -0.093
+        },
+        "fit_sec": 1.28
+      },
+      "XGBoost": {
+        "train": {
+          "mae": 0.0603,
+          "rmse": 0.0948,
+          "r2": 0.6063
+        },
+        "val": {
+          "mae": 0.0745,
+          "rmse": 0.1164,
+          "r2": 0.0315
+        },
+        "test": {
+          "mae": 0.0982,
+          "rmse": 0.1492,
+          "r2": -0.0521
+        },
+        "fit_sec": 0.69
+      }
+    },
+    "top_features": [
+      {
+        "feature": "start_lap",
+        "importance": 0.24273
+      },
+      {
+        "feature": "track_temp_mean",
+        "importance": 0.10442
+      },
+      {
+        "feature": "humidity_mean",
+        "importance": 0.09425
+      },
+      {
+        "feature": "stint_num_est",
+        "importance": 0.08548
+      },
+      {
+        "feature": "grid",
+        "importance": 0.07857
+      },
+      {
+        "feature": "rainfall_ratio",
+        "importance": 0.07726
+      },
+      {
+        "feature": "air_temp_mean",
+        "importance": 0.06393
+      },
+      {
+        "feature": "race_total_laps",
+        "importance": 0.0581
+      },
+      {
+        "feature": "round",
+        "importance": 0.04718
+      },
+      {
+        "feature": "circuitId_3",
+        "importance": 0.03125
+      },
+      {
+        "feature": "circuitId_15",
+        "importance": 0.01839
+      },
+      {
+        "feature": "circuitId_6",
+        "importance": 0.01283
+      }
+    ]
+  }
+}

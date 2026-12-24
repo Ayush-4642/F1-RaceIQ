@@ -1,0 +1,215 @@
+modern_constructor_id,constructorId,name,nationality,mapping_source
+adams,161,Adams,American,historical_exact_ref
+afm,147,AFM,German,historical_exact_ref
+ags,39,AGS,French,historical_exact_ref
+alfa,51,Alfa Romeo,Swiss,historical_exact_ref
+alphatauri,213,AlphaTauri,Italian,historical_exact_ref
+alpine,214,Alpine F1 Team,French,historical_exact_ref
+alta,126,Alta,British,historical_exact_ref
+amon,78,Amon,New Zealander,historical_exact_ref
+apollon,71,Apollon,Swiss,historical_exact_ref
+arrows,21,Arrows,British,historical_exact_ref
+arzani-volpini,137,Arzani-Volpini,Italian,historical_exact_ref
+aston_martin,117,Aston Martin,British,historical_exact_ref
+ats,54,ATS,Italian,historical_exact_ref
+audi,216,Audi,German,modern_new_entity
+bar,16,BAR,British,historical_exact_ref
+behra-porsche,104,Behra-Porsche,Italian,historical_exact_ref
+bellasi,85,Bellasi,Swiss,historical_exact_ref
+benetton,22,Benetton,Italian,historical_exact_ref
+bmw,145,BMW,German,historical_exact_ref
+bmw_sauber,2,BMW Sauber,German,historical_exact_ref
+boro,70,Boro,Dutch,historical_exact_ref
+brabham,34,Brabham,British,historical_exact_ref
+brabham-alfa_romeo,204,Brabham-Alfa Romeo,British,historical_exact_ref
+brabham-brm,181,Brabham-BRM,British,historical_exact_ref
+brabham-climax,183,Brabham-Climax,British,historical_exact_ref
+brabham-ford,182,Brabham-Ford,British,historical_exact_ref
+brabham-repco,191,Brabham-Repco,British,historical_exact_ref
+brawn,23,Brawn,British,historical_exact_ref
+brm,66,BRM,British,historical_exact_ref
+brm-ford,197,BRM-Ford,British,historical_exact_ref
+bromme,139,Bromme,American,historical_exact_ref
+brp,94,BRP,British,historical_exact_ref
+bugatti,130,Bugatti,French,historical_exact_ref
+butterworth,152,Aston Butterworth,British,historical_exact_ref
+cadillac,217,Cadillac F1 Team,American,modern_new_entity
+caterham,207,Caterham,Malaysian,historical_exact_ref
+cisitalia,153,Cisitalia,Italian,historical_exact_ref
+coloni,42,Coloni,Italian,historical_exact_ref
+connaught,125,Connaught,British,historical_exact_ref
+connew,84,Connew,British,historical_exact_ref
+cooper,87,Cooper,British,historical_exact_ref
+cooper-alfa_romeo,178,Cooper-Alfa Romeo,British,historical_exact_ref
+cooper-ats,193,Cooper-ATS,British,historical_exact_ref
+cooper-borgward,169,Cooper-Borgward,British,historical_exact_ref
+cooper-brm,195,Cooper-BRM,British,historical_exact_ref
+cooper-castellotti,171,Cooper-Castellotti,British,historical_exact_ref
+cooper-climax,170,Cooper-Climax,British,historical_exact_ref
+cooper-ferrari,192,Cooper-Ferrari,British,historical_exact_ref
+cooper-ford,186,Cooper-Ford,British,historical_exact_ref
+cooper-maserati,167,Cooper-Maserati,British,historical_exact_ref
+cooper-osca,168,Cooper-OSCA,British,historical_exact_ref
+dallara,35,Dallara,Italian,historical_exact_ref
+de_tomaso-alfa_romeo,175,De Tomaso-Alfa Romeo,Italian,historical_exact_ref
+de_tomaso-ferrari,179,De Tomaso-Ferrari,Italian,historical_exact_ref
+de_tomaso-osca,174,De Tomaso-Osca,Italian,historical_exact_ref
+deidt,150,Deidt,American,historical_exact_ref
+del_roy,143,Del Roy,American,historical_exact_ref
+derrington,96,Derrington,British,historical_exact_ref
+dunn,120,Dunn,American,historical_exact_ref
+eagle,88,Eagle,American,historical_exact_ref
+eagle-climax,189,Eagle-Climax,American,historical_exact_ref
+eagle-weslake,190,Eagle-Weslake,American,historical_exact_ref
+elder,121,Elder,American,historical_exact_ref
+emeryson,99,Emeryson,British,historical_exact_ref
+emw,146,EMW,East German,historical_exact_ref
+enb,100,ENB,Belgian,historical_exact_ref
+ensign,57,Ensign,British,historical_exact_ref
+epperly,108,Epperly,American,historical_exact_ref
+era,151,ERA,British,historical_exact_ref
+eurobrun,44,Euro Brun,Italian,historical_exact_ref
+ewing,116,Ewing,American,historical_exact_ref
+ferguson,102,Ferguson,British,historical_exact_ref
+ferrari,6,Ferrari,Italian,historical_exact_ref
+fittipaldi,56,Fittipaldi,Brazilian,historical_exact_ref
+fondmetal,36,Fondmetal,Italian,historical_exact_ref
+footwork,29,Footwork,British,historical_exact_ref
+force_india,10,Force India,Indian,historical_exact_ref
+forti,28,Forti,Italian,historical_exact_ref
+frazer_nash,148,Frazer Nash,British,historical_exact_ref
+fry,123,Fry,British,historical_exact_ref
+gilby,97,Gilby,British,historical_exact_ref
+gordini,128,Gordini,French,historical_exact_ref
+haas,210,Haas F1 Team,American,historical_exact_ref
+hall,155,Hall,American,historical_exact_ref
+hesketh,64,Hesketh,British,historical_exact_ref
+hill,75,Embassy Hill,British,historical_exact_ref
+honda,11,Honda,Japanese,historical_exact_ref
+hrt,164,HRT,Spanish,historical_exact_ref
+hwm,133,HWM,British,historical_exact_ref
+iso_marlboro,80,Iso Marlboro,British,historical_exact_ref
+jaguar,19,Jaguar,British,historical_exact_ref
+jbw,101,JBW,British,historical_exact_ref
+jordan,17,Jordan,Irish,historical_exact_ref
+kauhsen,61,Kauhsen,German,historical_exact_ref
+klenk,140,Klenk,German,historical_exact_ref
+kojima,72,Kojima,Japanese,historical_exact_ref
+kurtis_kraft,113,Kurtis Kraft,American,historical_exact_ref
+kuzma,114,Kuzma,American,historical_exact_ref
+lago,154,Talbot-Lago,French,historical_exact_ref
+lambo,40,Lambo,Italian,historical_exact_ref
+lancia,132,Lancia,Italian,historical_exact_ref
+langley,157,Langley,American,historical_exact_ref
+larrousse,33,Larrousse,French,historical_exact_ref
+lds,89,LDS,South African,historical_exact_ref
+lds-alfa_romeo,185,LDS-Alfa Romeo,South African,historical_exact_ref
+lds-climax,184,LDS-Climax,South African,historical_exact_ref
+lec,68,LEC,British,historical_exact_ref
+lesovsky,110,Lesovsky,American,historical_exact_ref
+leyton,41,Leyton House,British,historical_exact_ref
+life,47,Life,Italian,historical_exact_ref
+ligier,27,Ligier,French,historical_exact_ref
+lola,26,Lola,British,historical_exact_ref
+lotus-borgward,177,Lotus-Borgward,British,historical_exact_ref
+lotus-brm,176,Lotus-BRM,British,historical_exact_ref
+lotus-climax,172,Lotus-Climax,British,historical_exact_ref
+lotus-ford,180,Lotus-Ford,British,historical_exact_ref
+lotus-maserati,173,Lotus-Maserati,British,historical_exact_ref
+lotus-pw,201,Lotus-Pratt &amp; Whitney,British,historical_exact_ref
+lotus_f1,208,Lotus F1,British,historical_exact_ref
+lotus_racing,205,Lotus,Malaysian,historical_exact_ref
+lyncar,76,Lyncar,British,historical_exact_ref
+maki,74,Maki,Japanese,historical_exact_ref
+manor,209,Manor Marussia,British,historical_exact_ref
+march,37,March,British,historical_exact_ref
+march-alfa_romeo,199,March-Alfa Romeo,British,historical_exact_ref
+march-ford,200,March-Ford,British,historical_exact_ref
+marchese,156,Marchese,American,historical_exact_ref
+martini,65,Martini,French,historical_exact_ref
+marussia,206,Marussia,Russian,historical_exact_ref
+maserati,105,Maserati,Italian,historical_exact_ref
+matra,82,Matra,French,historical_exact_ref
+matra-ford,196,Matra-Ford,French,historical_exact_ref
+mbm,103,MBM,Swiss,historical_exact_ref
+mcguire,69,McGuire,Australian,historical_exact_ref
+mclaren,1,McLaren,British,historical_exact_ref
+mclaren-alfa_romeo,198,McLaren-Alfa Romeo,British,historical_exact_ref
+mclaren-brm,194,McLaren-BRM,British,historical_exact_ref
+mclaren-ford,187,McLaren-Ford,British,historical_exact_ref
+mclaren-seren,188,McLaren-Serenissima,British,historical_exact_ref
+mercedes,131,Mercedes,German,historical_exact_ref
+merzario,60,Merzario,Italian,historical_exact_ref
+meskowski,112,Meskowski,American,historical_exact_ref
+mf1,13,MF1,Russian,historical_exact_ref
+milano,163,Milano,Italian,historical_exact_ref
+minardi,18,Minardi,Italian,historical_exact_ref
+moda,38,Andrea Moda,Italian,historical_exact_ref
+moore,119,Moore,American,historical_exact_ref
+nichels,138,Nichels,American,historical_exact_ref
+olson,159,Olson,American,historical_exact_ref
+onyx,46,Onyx,British,historical_exact_ref
+osca,127,OSCA,Italian,historical_exact_ref
+osella,45,Osella,Italian,historical_exact_ref
+pacific,30,Pacific,British,historical_exact_ref
+pankratz,136,Pankratz,American,historical_exact_ref
+parnelli,73,Parnelli,American,historical_exact_ref
+pawl,135,Pawl,American,historical_exact_ref
+penske,67,Penske,American,historical_exact_ref
+phillips,109,Phillips,American,historical_exact_ref
+politoys,83,Politoys,British,historical_exact_ref
+porsche,95,Porsche,German,historical_exact_ref
+prost,20,Prost,French,historical_exact_ref
+protos,90,Protos,British,historical_exact_ref
+racing_point,211,Racing Point,British,historical_exact_ref
+rae,158,Rae,American,historical_exact_ref
+ram,50,RAM,British,historical_exact_ref
+rb,215,RB F1 Team,Italian,historical_exact_ref
+re,93,RE,Rhodesian,historical_exact_ref
+rebaque,62,Rebaque,Mexican,historical_exact_ref
+red_bull,9,Red Bull,Austrian,historical_exact_ref
+renault,4,Renault,French,historical_exact_ref
+rial,48,Rial,German,historical_exact_ref
+sauber,15,Sauber,Swiss,historical_exact_ref
+scarab,106,Scarab,American,historical_exact_ref
+schroeder,134,Schroeder,American,historical_exact_ref
+scirocco,92,Scirocco,British,historical_exact_ref
+shadow,58,Shadow,British,historical_exact_ref
+shadow-ford,202,Shadow-Ford,British,historical_exact_ref
+shadow-matra,203,Shadow-Matra,British,historical_exact_ref
+shannon,91,Shannon,British,historical_exact_ref
+sherman,149,Sherman,American,historical_exact_ref
+simca,141,Simca,French,historical_exact_ref
+simtek,31,Simtek,British,historical_exact_ref
+snowberger,162,Snowberger,American,historical_exact_ref
+spirit,52,Spirit,British,historical_exact_ref
+spyker,12,Spyker,Dutch,historical_exact_ref
+spyker_mf1,14,Spyker MF1,Dutch,historical_exact_ref
+stebro,98,Stebro,Canadian,historical_exact_ref
+stevens,129,Stevens,American,historical_exact_ref
+stewart,24,Stewart,British,historical_exact_ref
+super_aguri,8,Super Aguri,Japanese,historical_exact_ref
+surtees,63,Surtees,British,historical_exact_ref
+sutton,122,Sutton,American,historical_exact_ref
+team_lotus,32,Team Lotus,British,historical_exact_ref
+tec-mec,124,Tec-Mec,Italian,historical_exact_ref
+tecno,81,Tecno,Italian,historical_exact_ref
+theodore,55,Theodore,Hong Kong,historical_exact_ref
+token,79,Token,British,historical_exact_ref
+toleman,53,Toleman,British,historical_exact_ref
+tomaso,86,De Tomaso,Italian,historical_exact_ref
+toro_rosso,5,Toro Rosso,Italian,historical_exact_ref
+toyota,7,Toyota,Japanese,historical_exact_ref
+trevis,111,Trevis,American,historical_exact_ref
+trojan,77,Trojan,British,historical_exact_ref
+turner,142,Turner,American,historical_exact_ref
+tyrrell,25,Tyrrell,British,historical_exact_ref
+vanwall,118,Vanwall,British,historical_exact_ref
+veritas,144,Veritas,German,historical_exact_ref
+vhristensen,115,Christensen,American,historical_exact_ref
+virgin,166,Virgin,British,historical_exact_ref
+watson,107,Watson,American,historical_exact_ref
+wetteroth,160,Wetteroth,American,historical_exact_ref
+williams,3,Williams,British,historical_exact_ref
+wolf,59,Wolf,Canadian,historical_exact_ref
+zakspeed,49,Zakspeed,German,historical_exact_ref

@@ -1,0 +1,64 @@
+{
+  "historical_rows": {
+    "circuits": 77,
+    "races": 1125,
+    "races_2020_2024": 107,
+    "drivers": 861,
+    "constructors": 212,
+    "status": 139,
+    "seasons": 75,
+    "constructor_results": 12625,
+    "constructor_standings": 13391,
+    "driver_standings": 34863,
+    "qualifying": 10494,
+    "results": 26759,
+    "lap_times": 589081,
+    "pit_stops": 11371,
+    "sprint_results": 300
+  },
+  "modern_extension": {
+    "drivers_mapped_exact": 861,
+    "drivers_new_modern": 18,
+    "constructors_mapped_exact": 212,
+    "constructors_new_modern": 2,
+    "circuits_mapped_exact": 77,
+    "circuits_new_modern": 1,
+    "results_2025_rows": 479,
+    "results_2025_rounds": 24,
+    "results_2026_rows": 66,
+    "results_2026_rounds": 3
+  },
+  "weather": {
+    "raw_rows": 18214,
+    "exact_duplicates_removed": 582,
+    "clean_rows": 17632,
+    "race_rounds_covered": 120
+  },
+  "tyre_strategy": {
+    "rows": 4611,
+    "years": [
+      2018,
+      2019,
+      2020,
+      2021,
+      2022
+    ],
+    "dry_valid_stints": 3574,
+    "clean_deg_slope_rows": 3153,
+    "note": "Unverified engineered columns (fuel_slope, fuel_bias, deg_slope, deg_bias, lag_slope_mean, lag_bias_mean) are NEVER used as input predictors."
+  },
+  "ml_ready": {
+    "modern_laps_total": 116577,
+    "modern_normal_laps": 103157,
+    "modern_abnormal_gt180": 639,
+    "modern_race_wide_candidate": 568,
+    "modern_pit_laps": 3934,
+    "lap_time_ml_rows": 99681,
+    "pit_stop_ml_rows": 112586,
+    "pit_next_3_laps_pos_rate": 0.0921,
+    "pit_this_lap_pos_rate": 0.0315,
+    "derived_stint_deg_2020_2024_rows": 4852,
+    "stint_length_ml_rows": 3574,
+    "tyre_deg_ml_rows": 3153
+  }
+}

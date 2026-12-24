@@ -1,0 +1,44 @@
+season,position,points,wins,driver_id,constructor,driverId
+2025,1.0,423.0,7,norris,McLaren,846
+2025,2.0,421.0,8,max_verstappen,Red Bull,830
+2025,3.0,410.0,7,piastri,McLaren,857
+2025,4.0,319.0,2,russell,Mercedes,847
+2025,5.0,242.0,0,leclerc,Ferrari,844
+2025,6.0,156.0,0,hamilton,Ferrari,1
+2025,7.0,150.0,0,antonelli,Mercedes,863
+2025,8.0,73.0,0,albon,Williams,848
+2025,9.0,64.0,0,sainz,Williams,832
+2025,10.0,56.0,0,alonso,Aston Martin,4
+2025,11.0,51.0,0,hulkenberg,Sauber,807
+2025,12.0,51.0,0,hadjar,RB F1 Team,872
+2025,13.0,41.0,0,bearman,Haas F1 Team,860
+2025,14.0,38.0,0,lawson,Red Bull,859
+2025,15.0,38.0,0,ocon,Haas F1 Team,839
+2025,16.0,33.0,0,stroll,Aston Martin,840
+2025,17.0,33.0,0,tsunoda,RB F1 Team,852
+2025,18.0,22.0,0,gasly,Alpine F1 Team,842
+2025,19.0,19.0,0,bortoleto,Sauber,866
+2025,20.0,0.0,0,colapinto,Alpine F1 Team,861
+2025,21.0,0.0,0,doohan,Alpine F1 Team,862
+2026,1.0,72.0,2,antonelli,Mercedes,863
+2026,2.0,63.0,1,russell,Mercedes,847
+2026,3.0,49.0,0,leclerc,Ferrari,844
+2026,4.0,41.0,0,hamilton,Ferrari,1
+2026,5.0,25.0,0,norris,McLaren,846
+2026,6.0,21.0,0,piastri,McLaren,857
+2026,7.0,17.0,0,bearman,Haas F1 Team,860
+2026,8.0,15.0,0,gasly,Alpine F1 Team,842
+2026,9.0,12.0,0,max_verstappen,Red Bull,830
+2026,10.0,10.0,0,lawson,RB F1 Team,859
+2026,11.0,4.0,0,arvid_lindblad,RB F1 Team,876
+2026,12.0,4.0,0,hadjar,Red Bull,872
+2026,13.0,2.0,0,bortoleto,Audi,866
+2026,14.0,2.0,0,sainz,Williams,832
+2026,15.0,1.0,0,ocon,Haas F1 Team,839
+2026,16.0,1.0,0,colapinto,Alpine F1 Team,861
+2026,17.0,0.0,0,hulkenberg,Audi,807
+2026,18.0,0.0,0,albon,Williams,848
+2026,19.0,0.0,0,bottas,Cadillac F1 Team,822
+2026,20.0,0.0,0,perez,Cadillac F1 Team,815
+2026,21.0,0.0,0,alonso,Aston Martin,4
+2026,22.0,0.0,0,stroll,Aston Martin,840
